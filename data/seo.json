@@ -1,0 +1,72 @@
+{
+  "siteKeywords": [
+    "ISC Class 12 previous year papers",
+    "ISC Class 12 specimen papers",
+    "ISC Class XII PYQ PDF",
+    "ISC 2027 board exam papers",
+    "CISCE ISC specimen papers"
+  ],
+  "typeAliases": {
+    "Previous Year Papers": [
+      "PYQ",
+      "PYQs",
+      "previous year question papers",
+      "board question papers",
+      "past papers"
+    ],
+    "Specimen Papers": [
+      "CISCE specimen papers",
+      "specimen question papers",
+      "official specimen papers"
+    ],
+    "Sample Papers": [
+      "mock papers",
+      "practice papers",
+      "model papers"
+    ],
+    "Question Banks": [
+      "chapterwise question bank",
+      "important questions",
+      "QB"
+    ],
+    "Notes": [
+      "revision notes",
+      "chapter notes",
+      "study notes"
+    ],
+    "Solutions": [
+      "solved papers",
+      "answer key",
+      "marking scheme"
+    ]
+  },
+  "subjectAliases": {
+    "englishlang": [
+      "English 1",
+      "English Paper 1"
+    ],
+    "englishlit": [
+      "English 2",
+      "English Paper 2",
+      "English Literature"
+    ],
+    "maths": [
+      "Maths",
+      "Math"
+    ],
+    "computer": [
+      "CS",
+      "Computer",
+      "Java"
+    ],
+    "accounts": [
+      "Accountancy"
+    ],
+    "physical-education": [
+      "PE",
+      "PED"
+    ]
+  },
+  "subjectKeywords": {},
+  "resourceKeywords": {}
+}

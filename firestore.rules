@@ -1,0 +1,112 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Counter helper: true only when `_last` names a valid key and that ONE key increases by exactly 1
+    function oneIncrement() {
+      let k = request.resource.data.get('_last', '');
+      let changed = request.resource.data.diff(resource.data).affectedKeys();
+      return k is string
+        && k.matches('[a-z0-9-]{1,80}')
+        && changed.hasOnly([k, '_last'])
+        && k in changed
+        && request.resource.data.size() <= 1001
+        && request.resource.data[k] is int
+        && request.resource.data[k] == resource.data.get(k, 0) + 1;
+    }
+
+    // Same idea for the very first write that creates a counter document: `_last` + that one field set to 1
+    function firstIncrement() {
+      let k = request.resource.data.get('_last', '');
+      return k is string
+        && k.matches('[a-z0-9-]{1,80}')
+        && request.resource.data.keys().hasOnly([k, '_last'])
+        && request.resource.data.size() == 2
+        && request.resource.data[k] == 1;
+    }
+
+    // Live presence helper: `_last` names one session key (`s_...`), either setting "<paperId>|<epochSec>" or deleting it
+    function validLiveSession(k) {
+      return k is string
+        && k.matches('s_[a-z0-9]{8,16}')
+        && (!(k in request.resource.data)
+          || (request.resource.data[k] is string
+            && request.resource.data[k].matches('[a-z0-9-]{1,80}\\|[0-9]{10,13}')));
+    }
+
+    match /users/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+
+      allow create, update: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['uid', 'createdAt', 'updatedAt', 'prefs', 'saved', 'history', 'progress'])
+        && request.resource.data.uid == uid
+        && (!('saved' in request.resource.data) || request.resource.data.saved.size() <= 1000)
+        && (!('history' in request.resource.data) || request.resource.data.history.size() <= 300)
+        && (!('progress' in request.resource.data) || request.resource.data.progress.size() <= 100)
+        && (!('prefs' in request.resource.data) || request.resource.data.prefs.size() <= 10);
+
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // NEW download counter: ONE document, stats/downloads = { "<paper id>": count, ... }
+    match /stats/downloads {
+      allow read: if true;
+      allow create: if firstIncrement();
+      allow update: if oneIncrement();
+      // TEMPORARY, only while running seed-counts.js: remove the // below, publish, seed, put // back, publish.
+      // allow create: if true;
+    }
+
+    // Opens and timed exams: ONE document, stats/activity = { "o-<paper id>": opens, "e-<paper id>": exams, ... }
+    // Same rule as the downloads (one field, +1 per write). The first count creates the document, so no seeding.
+    match /stats/activity {
+      allow read: if true;
+      allow create: if firstIncrement();
+      allow update: if oneIncrement();
+    }
+
+    // Active viewers right now: ONE document, stats/live = { "s_<session>": "<paper id>|<epochSec>", ... }
+    // Also allows pure field-removal sweeps (no fields added or modified) so stale sessions can be pruned.
+    match /stats/live {
+      allow read: if true;
+      allow create: if validLiveSession(request.resource.data.get('_last', ''))
+        && request.resource.data.keys().hasOnly(['_last', request.resource.data.get('_last', '')]);
+      allow update: if (validLiveSession(request.resource.data.get('_last', ''))
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['_last', request.resource.data.get('_last', '')]))
+        || (request.resource.data.diff(resource.data).addedKeys().size() == 0
+          && request.resource.data.diff(resource.data).changedKeys().size() == 0
+          && !('_last' in request.resource.data.diff(resource.data).removedKeys()));
+    }
+
+    // Ads poll: ONE document, stats/poll = { "ads-yes": count, "ads-no": count }
+    match /stats/poll {
+      allow read: if true;
+      allow create: if firstIncrement()
+        && request.resource.data._last in ['ads-yes', 'ads-no'];
+      allow update: if oneIncrement()
+        && request.resource.data._last in ['ads-yes', 'ads-no'];
+    }
+
+    // Missing paper requests: one document per submission
+    match /requests/{reqId} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['text', 'subject', 'year', 'at'])
+        && request.resource.data.size() == 4
+        && request.resource.data.text is string
+        && request.resource.data.text.size() >= 3
+        && request.resource.data.text.size() <= 300
+        && request.resource.data.subject is string
+        && request.resource.data.subject.size() <= 60
+        && request.resource.data.year is string
+        && request.resource.data.year.size() <= 20
+        && request.resource.data.at is int;
+      allow update, delete: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
