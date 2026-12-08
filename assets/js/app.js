@@ -765,7 +765,7 @@
   el.shLink.addEventListener('focus', () => el.shLink.select());
   el.shNative.addEventListener('click', () => {
     const r = state.shareFor; if (!r) return;
-    navigator.share({ title: r.title, text: r.title + ' (ISC Class XIIII)', url: shareLink(r) }).catch(() => {});
+    navigator.share({ title: r.title, text: r.title + ' (ISC Class XII)', url: shareLink(r) }).catch(() => {});
   });
 
   /* ---------- reader + deep links ---------- */

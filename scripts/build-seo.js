@@ -385,7 +385,7 @@ function main() {
     // landing pages: the page's own heading becomes the visible H1 and lead line (the home page keeps its design copy)
     if (meta.h1) {
       page = page
-        .replace('<h1 id="h1">ISC Class XIIII, ready to study.</h1>', () => `<h1 id="h1" class="h1-landing">${esc(meta.h1)}</h1>`)
+        .replace('<h1 id="h1">ISC Class XII, ready to study.</h1>', () => `<h1 id="h1" class="h1-landing">${esc(meta.h1)}</h1>`)
         .replace('<p>Notes, past papers and solutions by Shekhar Kumar Jha. Read them right here, or download the PDF.</p>', () => `<p>${esc(meta.lead)}</p>`);
     }
     return page
@@ -426,7 +426,7 @@ function main() {
     heading: 'ISC Class 12 resources', intro: `Free ISC Class ${classLabel} papers, specimen papers, notes and solutions by ${OWNER}.`,
     list: listHtml(live),
     copy: `<div class="seo-copy"><h2>Free ISC Class 12 papers, specimen papers, sample papers and notes</h2>` +
-      `<p>One place for ISC Class 12 (Class XIIII) study material for the 2027 board exams: previous year board papers, CISCE specimen papers, sample papers, question banks, notes and solutions for English Language, English Literature, Hindi, History and Civics, Geography, Mathematics, Physics, Chemistry, Biology, Commercial Studies (Commerce), Computer Applications and Economic Applications.</p>` +
+      `<p>One place for ISC Class 12 (Class XII) study material for the 2027 board exams: previous year board papers, CISCE specimen papers, sample papers, question banks, notes and solutions for English Language, English Literature, Hindi, History and Civics, Geography, Mathematics, Physics, Chemistry, Biology, Commercial Studies (Commerce), Computer Applications and Economic Applications.</p>` +
       (siteKeywords.length ? `<p>Students also search for: ${esc(joinWords(siteKeywords))}.</p>` : '') +
       `<p>Read every PDF in your browser, download it free, or run a timed exam with a countdown, a beep and a score history. An account is optional and keeps your bookmarks, exam history and place in each paper on all your devices.</p>` +
       `<p>This is an independent library and is not affiliated with CISCE. Check the official CISCE website for the latest specimen papers and notifications.</p></div>`,
