@@ -14,7 +14,7 @@ window.ICSE_CONFIG = {
 
   // "Report an error" opens an email to this address. CHANGE THIS to your own.
   // Google Analytics 4 measurement ID (public). Leave "" to switch visitor statistics off.
-  analyticsId: "G-6XLM3D1V87",
+  analyticsId: "G-18XKCP2QN9",
 
   reportEmail: "jhakumarshekhar11@gmail.com",
 
