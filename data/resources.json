@@ -106,6 +106,18 @@
       "accent": "#67e8f9",
       "code": "865",
       "altCode": "865A"
+    },
+    {
+      "id": "sanskrit",
+      "name": "Sanskrit",
+      "accent": "#fda4af",
+      "code": "838"
+    },
+    {
+      "id": "elective-engish",
+      "name": "Elective Engish",
+      "accent": "#c4b5fd",
+      "code": "850"
     }
   ],
   "types": [
