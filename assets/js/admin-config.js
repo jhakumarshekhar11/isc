@@ -20,7 +20,7 @@ window.ADMIN_CONFIG = {
   // Analytics tab (reads your Google Analytics 4 numbers). Both values are public identifiers, not secrets.
   // See "Analytics page" in README.md for the one-time Google setup.
   analytics: {
-    propertyId: "560012443",   // GA4 property ID: numbers only, from Analytics > Admin > Property details
-    clientId: "335003334337-tvbf6lqn5jgu6migq5ef7bafr4uf66j0.apps.googleusercontent.com"      // OAuth Web client ID from Google Cloud, ends in .apps.googleusercontent.com
+    propertyId: "568324331",   // GA4 property ID: numbers only, from Analytics > Admin > Property details
+    clientId: "111190410278-3qe1i93042hpkod7vijfai740g19kefc.apps.googleusercontent.com"      // OAuth Web client ID from Google Cloud, ends in .apps.googleusercontent.com
   }
 };
