@@ -118,6 +118,36 @@
       "name": "Elective Engish",
       "accent": "#c4b5fd",
       "code": "850"
+    },
+    {
+      "id": "sociology",
+      "name": "Sociology",
+      "accent": "#f9a8d4",
+      "code": "854"
+    },
+    {
+      "id": "business-studies",
+      "name": "Business Studies",
+      "accent": "#5eead4",
+      "code": "859"
+    },
+    {
+      "id": "electricity-electronics",
+      "name": "Electricity & Electronics",
+      "accent": "#f0abfc",
+      "code": "866"
+    },
+    {
+      "id": "biotechnology",
+      "name": "Biotechnology",
+      "accent": "#86efac",
+      "altCode": "878A"
+    },
+    {
+      "id": "mass-media-communication",
+      "name": "Mass Media & Communication",
+      "accent": "#fcd34d",
+      "code": "879"
     }
   ],
   "types": [
