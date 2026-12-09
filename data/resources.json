@@ -451,23 +451,6 @@
       "draft": true,
       "description": "",
       "tags": []
-    },
-    {
-      "id": "englishlang-2026-previous-year-paper-2",
-      "title": "ISC 2026 English Language",
-      "subject": "englishlang",
-      "class": "XII",
-      "type": "Previous Year Papers",
-      "year": 2026,
-      "file": "/pdfs/englishlang-2026-previous-year-paper-2.pdf",
-      "pages": 7,
-      "size_kb": 513,
-      "added": "2026-12-09",
-      "updated": "2026-12-09",
-      "downloads": 0,
-      "draft": true,
-      "description": "",
-      "tags": []
     }
   ]
 }
