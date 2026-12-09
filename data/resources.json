@@ -4,113 +4,108 @@
       "id": "englishlang",
       "name": "English Language",
       "accent": "#03b5a9",
-      "code": "801",
-      "altCode": "ENG1"
+      "altCode": "801A"
     },
     {
       "id": "englishlit",
       "name": "Literature in English",
       "accent": "#fcd34d",
-      "code": "801",
-      "altCode": "ENG2"
+      "altCode": "801B"
     },
     {
       "id": "physics",
       "name": "Physics",
       "accent": "#0077b6",
       "code": "861",
-      "altCode": "PHY"
+      "altCode": "861A"
     },
     {
       "id": "chemistry",
       "name": "Chemistry",
       "accent": "#bf00ff",
       "code": "862",
-      "altCode": "CHE"
+      "altCode": "862A"
     },
     {
       "id": "biology",
       "name": "Biology",
       "accent": "#0e8f33",
       "code": "863",
-      "altCode": "BIO"
+      "altCode": "863A"
     },
     {
       "id": "maths",
       "name": "Mathematics",
       "accent": "#a28067",
-      "code": "860",
-      "altCode": "MAT"
+      "code": "860"
     },
     {
       "id": "computer",
       "name": "Computer Science",
       "accent": "#007bff",
-      "code": "868",
-      "altCode": "CSC"
+      "code": "868"
     },
     {
       "id": "commerce",
       "name": "Commerce",
       "accent": "#553b39",
-      "code": "857",
-      "altCode": "COM"
+      "code": "857"
     },
     {
       "id": "accounts",
       "name": "Accounts",
       "accent": "#38bdf8",
-      "code": "858",
-      "altCode": "ACC"
+      "code": "858"
     },
     {
       "id": "economics",
       "name": "Economics",
       "accent": "#b7410e",
-      "code": "856",
-      "altCode": "ECO"
+      "code": "856"
     },
     {
       "id": "history",
-      "name": "History",
+      "name": "Legal Studies",
       "accent": "#cd5c5c",
-      "code": "851",
-      "altCode": "HIS"
+      "code": "881"
     },
     {
       "id": "geography",
       "name": "Geography",
       "accent": "#2e8b57",
-      "code": "853",
-      "altCode": "GEO"
+      "code": "853"
     },
     {
       "id": "hindi",
       "name": "Hindi",
       "accent": "#f59e0b",
-      "code": "805",
-      "altCode": "HIN"
+      "code": "805"
     },
     {
       "id": "psychology",
       "name": "Psychology",
       "accent": "#ec4899",
-      "code": "855",
-      "altCode": "PSY"
+      "code": "855"
     },
     {
       "id": "political-science",
       "name": "Political Science",
       "accent": "#8b5cf6",
-      "code": "852",
-      "altCode": "POL"
+      "code": "852"
     },
     {
       "id": "physical-education",
       "name": "Physical Education",
       "accent": "#eac58a",
       "code": "875",
-      "altCode": "PED"
+      "altCode": "875A"
+    },
+    {
+      "id": "fashion-designing",
+      "name": "Fashion Designing",
+      "accent": "#67e8f9",
+      "code": "865",
+      "altCode": "865A"
     }
   ],
   "types": [
