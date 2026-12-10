@@ -1,8 +1,8 @@
 <div align="center">
 
-# ISC Class X Resources
+# ISC Class XII Resources
 
-**A fast, glassy library of ISC Class 10 papers, specimen papers, notes and solutions.**
+**A fast, glassy library of ISC Class 12 papers, specimen papers, notes and solutions.**
 Read every PDF in the browser, run a timed exam on any paper, and manage it all from a hidden admin page.
 
 [**isc.shekharjha.tech**](https://isc.shekharjha.tech) &nbsp;·&nbsp; Plain HTML, CSS and JavaScript &nbsp;·&nbsp; Hosted on Cloudflare Pages &nbsp;·&nbsp; No framework, no database
@@ -57,7 +57,7 @@ This needs no setup per resource \u2014 it isn't admin-entered data, and it does
 | --- | --- | --- |
 | Top (chapter) | `Chapter <number>: <title>` or `Section <number>: <title>` | `Chapter 3: Climate`, `Section 2: Letter Writing (Question 2)` |
 | Sub | `A.`/`B.`/`C.` followed by "Multiple Choice Questions", "Short Questions" or "Long Questions" | `A. Multiple Choice Questions` |
-| Sub | `<number>.<number>` followed by any text | `1.1 ICSE 2026 Board Examination`, `2.1 Board Examination Papers (2023\u20132026)` |
+| Sub | `<number>.<number>` followed by any text | `1.1 ISC 2026 Board Examination`, `2.1 Board Examination Papers (2023\u20132026)` |
 
 Other wording won't be picked up \u2014 if a future bank titles things differently, the patterns in `scanOutline()`
 in `assets/js/viewer.js` are the place to add it. A cover page that lists all the chapters again (a "Chapters
@@ -184,10 +184,10 @@ Because assets are cached for five minutes, a change can take a few minutes to s
 
 ```json
 {
-  "id": "maths-2025-specimen-paper",
-  "title": "ICSE SPECIMEN 2025 Mathematics",
+  "id": "maths-2026-specimen-paper",
+  "title": "ISC SPECIMEN 2026 Mathematics",
   "subject": "maths",
-  "class": "X",
+  "class": "XII",
   "type": "Specimen Papers",
   "year": 2025,
   "file": "/pdfs/maths-2025-specimen-paper.pdf",
@@ -196,7 +196,7 @@ Because assets are cached for five minutes, a change can take a few minutes to s
   "added": "2026-10-11",
   "downloads": 0,
   "description": "Specimen paper and marking scheme of Mathematics.",
-  "tags": ["specimen paper", "maths", "2025"]
+  "tags": ["specimen paper", "maths", "2026"]
 }
 ```
 
@@ -206,12 +206,12 @@ Rules of thumb: `id` becomes the share link (`/?file=maths-2025-specimen-paper`)
 
 ## The admin page
 
-Open `icse.shekharjha.tech/admin`. It is not linked from the site and is hidden from search (a `noindex` tag, an `X-Robots-Tag` header and `robots.txt`).
+Open `isc.shekharjha.tech/admin`. It is not linked from the site and is hidden from search (a `noindex` tag, an `X-Robots-Tag` header and `robots.txt`).
 
 ### Signing in
 
 1. GitHub, Settings, Developer settings, **Fine-grained personal access tokens**, Generate new token.
-2. Repository access: **Only select repositories**, pick `jhakumarshekhar11/icse`.
+2. Repository access: **Only select repositories**, pick `jhakumarshekhar11/isc`.
 3. Permissions, Repository: **Contents: Read and write**. Leave the rest.
 4. Choose a short expiry (30 days), generate, paste it into the sign-in box.
 
