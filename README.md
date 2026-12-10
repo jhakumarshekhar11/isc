@@ -1,11 +1,11 @@
 <div align="center">
 
-# ICSE Class X Resources
+# ISC Class X Resources
 
-**A fast, glassy library of ICSE Class 10 papers, specimen papers, notes and solutions.**
+**A fast, glassy library of ISC Class 10 papers, specimen papers, notes and solutions.**
 Read every PDF in the browser, run a timed exam on any paper, and manage it all from a hidden admin page.
 
-[**icse.shekharjha.tech**](https://icse.shekharjha.tech) &nbsp;·&nbsp; Plain HTML, CSS and JavaScript &nbsp;·&nbsp; Hosted on Cloudflare Pages &nbsp;·&nbsp; No framework, no database
+[**isc.shekharjha.tech**](https://isc.shekharjha.tech) &nbsp;·&nbsp; Plain HTML, CSS and JavaScript &nbsp;·&nbsp; Hosted on Cloudflare Pages &nbsp;·&nbsp; No framework, no database
 
 </div>
 
@@ -33,13 +33,13 @@ Read every PDF in the browser, run a timed exam on any paper, and manage it all 
 
 | For students | For Me |
 | --- | --- |
-| **Smart search.** Type "ICSE Computer paper 2025" and the right filters switch on by themselves. | **Hidden admin** at `/admin`: upload, edit, drafts, bulk edit, undo, JSON backup. |
+| **Smart search.** Type "ISC Computer paper 2025" and the right filters switch on by themselves. | **Hidden admin** at `/admin`: upload, edit, drafts, bulk edit, undo, JSON backup. |
 | **Multi-select filters** for class, subject, type and year. Pick everything and it resets to All. | **Autoread on upload.** Subject, type and year from the file name, keywords, a description, time allowed, total marks and marking scheme page from the PDF. |
 | **Sorting:** Latest year (default, newest year first), Oldest added, Most downloaded. | **Every change is one Git commit**, so Cloudflare Pages redeploys on its own and Undo is one click. |
 | **In-page PDF reader** with zoom, page jump, fullscreen, pinch and swipe. A chapterwise question bank also gets a collapsible **Contents** sidebar, built automatically from its own text. | **SEO built at deploy time:** a page for every subject, type, year and paper, plus a sitemap. |
 | **Timed exams** with reading time, a countdown, a beep, History and scores. The marking scheme stays hidden until time is up. | **Per-subject exam defaults** for writing time and total marks, editable in the admin. |
 | **Bookmarks, share links, QR codes, WhatsApp share** and a "Report an error" button. **Optional accounts** (email or Google) sync bookmarks, history, progress and theme, with a "Continue where you left off" row. | **Download, open and timed exam counters** kept in your own Firebase project (two small Firestore documents), shown on every card. |
-| **Countdown to ICSE 2027**, read from the server clock, so a wrong phone clock cannot change it. | **Light and dark mode** on the site and the admin. They follow the device until you pick one. |
+| **Countdown to ISC 2027**, read from the server clock, so a wrong phone clock cannot change it. | **Light and dark mode** on the site and the admin. They follow the device until you pick one. |
 
 ### Chapters sidebar in the reader
 
