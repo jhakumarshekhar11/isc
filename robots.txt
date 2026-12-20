@@ -1,6 +1,7 @@
 User-agent: *
 Disallow: /admin
 Disallow: /auth/
+Disallow: /pdfs/
 Allow: /
 
 Sitemap: https://isc.shekharjha.tech/sitemap.xml
