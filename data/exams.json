@@ -1,7 +1,462 @@
 {
-  "title": "ISC Class XII Board Exams 2027",
+  "title": "ISC 2027",
   "label": "Exams begin on",
-  "date": "2027-02-15",
-  "time": "10:00",
-  "timezone": "+05:30"
+  "date": "2027-02-09",
+  "time": "13:45",
+  "timezone": "+05:30",
+  "rules": {
+    "readingMinutes": 15,
+    "slots": [
+      {
+        "start": "14:00",
+        "reading": "13:45",
+        "seatBy": "13:30"
+      },
+      {
+        "start": "09:00",
+        "reading": "08:45",
+        "seatBy": "08:30"
+      }
+    ]
+  },
+  "papers": [
+    {
+      "date": "2027-02-09",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Environmental Science; Western Music",
+      "detail": "Paper 1 (Theory)",
+      "show": false
+    },
+    {
+      "date": "2027-02-10",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "English Language",
+      "detail": "ENGLISH Paper 1 · also Modern English Paper 1",
+      "show": true,
+      "siteSubjects": [
+        "englishlang"
+      ]
+    },
+    {
+      "date": "2027-02-12",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Biotechnology",
+      "detail": "also Applied Maths, Robotics, Geometrical & Building Drawing",
+      "show": true,
+      "siteSubjects": [
+        "biotechnology"
+      ],
+      "groups": [
+        {
+          "label": "3 hrs.",
+          "items": [
+            "Applied Mathematics",
+            "Robotics - Paper 1 (Theory)",
+            "Geometrical and Building Drawing",
+            "Biotechnology"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-13",
+      "time": "09:00",
+      "reading": "08:45",
+      "seatBy": "08:30",
+      "duration": "3 hrs.",
+      "subject": "Art Paper 1",
+      "detail": "Drawing or Painting from Still Life",
+      "show": false
+    },
+    {
+      "date": "2027-02-15",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Literature in English",
+      "detail": "ENGLISH Paper 2",
+      "show": true,
+      "siteSubjects": [
+        "englishlit"
+      ]
+    },
+    {
+      "date": "2027-02-16",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Modern English – Paper 2",
+      "detail": "Literature in English",
+      "show": false
+    },
+    {
+      "date": "2027-02-18",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Economics",
+      "detail": "",
+      "show": true,
+      "siteSubjects": [
+        "economics"
+      ]
+    },
+    {
+      "date": "2027-02-22",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Hindi, Sanskrit & Other Languages",
+      "detail": "20 languages",
+      "show": true,
+      "siteSubjects": [
+        "hindi",
+        "sanskrit"
+      ],
+      "groups": [
+        {
+          "label": "3 hrs.",
+          "items": [
+            "Bengali",
+            "Gujarati",
+            "Hindi",
+            "Khasi",
+            "Mizo",
+            "Malayalam",
+            "Nepali",
+            "Odia",
+            "Punjabi",
+            "Tamil",
+            "Telugu",
+            "Urdu",
+            "Dzongkha",
+            "Lepcha",
+            "Chinese",
+            "Modern Armenian",
+            "Tibetan",
+            "Arabic",
+            "Sanskrit",
+            "German"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-24",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Chemistry",
+      "detail": "Paper 1 (Theory)",
+      "show": true,
+      "siteSubjects": [
+        "chemistry"
+      ]
+    },
+    {
+      "date": "2027-02-26",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Accountancy",
+      "detail": "",
+      "show": true,
+      "siteSubjects": [
+        "accounts"
+      ]
+    },
+    {
+      "date": "2027-02-27",
+      "time": "09:00",
+      "reading": "08:45",
+      "seatBy": "08:30",
+      "duration": "3 hrs.",
+      "subject": "Art Paper 2",
+      "detail": "Drawing or Painting from Nature",
+      "show": false
+    },
+    {
+      "date": "2027-03-01",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Mathematics",
+      "detail": "",
+      "show": true,
+      "siteSubjects": [
+        "maths"
+      ]
+    },
+    {
+      "date": "2027-03-03",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Physical Education",
+      "detail": "",
+      "show": true,
+      "siteSubjects": [
+        "physical-education"
+      ]
+    },
+    {
+      "date": "2027-03-04",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Home Science; Indian Music – Hindustani",
+      "detail": "Paper 1 (Theory)",
+      "show": false
+    },
+    {
+      "date": "2027-03-08",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Physics",
+      "detail": "Paper 1 (Theory)",
+      "show": true,
+      "siteSubjects": [
+        "physics"
+      ]
+    },
+    {
+      "date": "2027-03-09",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Mass Media & Communication",
+      "detail": "",
+      "show": true,
+      "siteSubjects": [
+        "mass-media-communication"
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Business Studies",
+      "detail": "",
+      "show": true,
+      "siteSubjects": [
+        "business-studies"
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Geography",
+      "detail": "",
+      "show": true,
+      "siteSubjects": [
+        "geography"
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "time": "09:00",
+      "reading": "08:45",
+      "seatBy": "08:30",
+      "duration": "3 hrs.",
+      "subject": "Art Paper 4",
+      "detail": "Original Imaginative Composition in Colour",
+      "show": false
+    },
+    {
+      "date": "2027-03-15",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Biology",
+      "detail": "Paper 1 (Theory)",
+      "show": true,
+      "siteSubjects": [
+        "biology"
+      ]
+    },
+    {
+      "date": "2027-03-17",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Computer Science",
+      "detail": "Paper 1 (Theory)",
+      "show": true,
+      "siteSubjects": [
+        "computer"
+      ]
+    },
+    {
+      "date": "2027-03-19",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "History",
+      "detail": "",
+      "show": false
+    },
+    {
+      "date": "2027-03-20",
+      "time": "09:00",
+      "reading": "08:45",
+      "seatBy": "08:30",
+      "duration": "3 hrs.",
+      "subject": "Art Paper 5",
+      "detail": "Crafts 'A'",
+      "show": false
+    },
+    {
+      "date": "2027-03-24",
+      "time": "09:00",
+      "reading": "08:45",
+      "seatBy": "08:30",
+      "duration": "3 hrs.",
+      "subject": "Art Paper 3",
+      "detail": "Drawing or Painting of a Living Person",
+      "show": false
+    },
+    {
+      "date": "2027-03-25",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Sociology",
+      "detail": "",
+      "show": true,
+      "siteSubjects": [
+        "sociology"
+      ]
+    },
+    {
+      "date": "2027-03-29",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Commerce",
+      "detail": "",
+      "show": true,
+      "siteSubjects": [
+        "commerce"
+      ]
+    },
+    {
+      "date": "2027-03-31",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Psychology",
+      "detail": "",
+      "show": true,
+      "siteSubjects": [
+        "psychology"
+      ]
+    },
+    {
+      "date": "2027-04-02",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Political Science",
+      "detail": "",
+      "show": true,
+      "siteSubjects": [
+        "political-science"
+      ]
+    },
+    {
+      "date": "2027-04-03",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Fashion Designing",
+      "detail": "Paper 1 (Theory) · also Geometrical & Mechanical Drawing",
+      "show": true,
+      "siteSubjects": [
+        "fashion-designing"
+      ]
+    },
+    {
+      "date": "2027-04-05",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Electricity and Electronics",
+      "detail": "also Artificial Intelligence Paper 1, Hospitality Management",
+      "show": true,
+      "siteSubjects": [
+        "electricity-electronics"
+      ],
+      "groups": [
+        {
+          "label": "3 hrs.",
+          "items": [
+            "Artificial Intelligence - Paper 1 (Theory)",
+            "Hospitality Management",
+            "Electricity and Electronics"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-06",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Elective English",
+      "detail": "",
+      "show": true,
+      "siteSubjects": [
+        "elective-engish"
+      ]
+    },
+    {
+      "date": "2027-04-08",
+      "time": "14:00",
+      "reading": "13:45",
+      "seatBy": "13:30",
+      "duration": "3 hrs.",
+      "subject": "Legal Studies",
+      "detail": "",
+      "show": true,
+      "siteSubjects": [
+        "history"
+      ]
+    }
+  ]
 }
