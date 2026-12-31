@@ -69,7 +69,7 @@ window.ICSE_CONFIG = {
     schemeFromYear: 2025,                    // specimen papers from this year have the marking scheme at the end of the PDF
     noSchemeTypes: ["Previous Year Papers"],  // these types never have a marking scheme: nothing is scanned or hidden for them, on the site and in the admin
     schemeWords: ["marking scheme", "answer key", "marking guidelines"],  // a page whose opening text has one of these starts the scheme
-    maxMarks: { default: 80, physics: 70, chemistry: 70, biology: 70, computer: 70, geography: 70, psychology: 70, 'physical-education': 70 },                            // total marks to use when a paper does not state them: a number, or { default: 80, computer: 100 } by subject id. Students cannot change the total
+    maxMarks: { default: 80, physics: 70, chemistry: 70, biology: 70, computer: 70, geography: 70, psychology: 70, 'physical-education': 70, sociology: 70, 'fashion-designing': 70, 'mass-media-communication': 70, biotechnology: 70 },                            // total marks to use when a paper does not state them: a number, or { default: 80, computer: 100 } by subject id. Students cannot change the total
     keepAwake: true,                         // keep the phone screen on while an exam runs
     beep: { src: "/assets/beep.mp3", default: true }   // played at the start, when writing begins and when time is up. Put the sound file at assets/beep.mp3
   },
